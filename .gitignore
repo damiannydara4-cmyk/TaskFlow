@@ -1,0 +1,37 @@
+# ===== Backend (Java / Maven) =====
+target/
+HELP.md
+*.class
+*.log
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== Frontend (Node / React / Vite) =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+npm-debug.log*
+
+# ===== Credenciais e configurações locais (NUNCA enviar) =====
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+*.pem
+*.key
+
+# ===== Editores e IDEs =====
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.factorypath
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+Desktop.ini
